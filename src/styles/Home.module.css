@@ -1,0 +1,25 @@
+.container {
+  overflow: hidden;
+}
+
+.textSection {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.textSection.animate {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.imageSection {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.imageSection.animate {
+  opacity: 1;
+  transform: translateX(0);
+}
